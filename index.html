@@ -98,7 +98,7 @@ header h1{margin:6px 0 2px}
   <div class="sub0">퍼셉트론 · 비용 · 정규화</div>
   <p class="lead0">메일 660통을 (링크, 글자 수, 느낌표) 공간에 찍고, 스팸을 가르다 틀리기만 하던 주판봇이 곱하고·재고·눈금을 맞추며 배워 가는 과정을 봐요.</p>
   <div class="parts"><span class="on">퍼셉트론 · 비용 · 정규화</span><a href="https://adminmrobo.github.io/deep_learning_00_neural_net_learns/">원작 6편 해설 ↗</a><a class="lab" href="https://adminmrobo.github.io/ahn_boat_lab_town/haru3d.html">2층 실험실 ↗</a></div>
-  </div><img src="images/cover.webp" alt="흰 좌표 방에서 주황빨강·초록·파랑 세 축이 뻗고, 빨강·파랑 점으로 바뀐 메일 봉투들이 떠 있으며, 하루가 가리키고 주판봇이 주판을 튕기고 초파리가 바라보는 픽셀아트 표지" width="960" height="540"></div>
+  </div><img src="images/cover.webp" alt="흰 좌표 방에서 주황빨강·초록·파랑 세 축 사이로 파랑 점은 위, 빨강 점은 아래에 떠 있고 금색 판이 그 사이를 가르며, 하루가 가리키고 초파리·주판봇·박사가 바라보는 픽셀아트 표지" width="960" height="540"></div>
 </header>
 <div class="app">
   <nav id="nav"></nav>
@@ -404,7 +404,7 @@ const EXP=[["doc_neutral", "jup_sweat", "sparkle", "fly_think"], ["happy", "poin
 /* 3D가 그려지지 않는 환경을 위한 한 줄 글 */
 /* ALT는 장면 파일(scenes.js)에 있음 */
 
-const COMIC={"img": [null, null, null, null], "faces": [["f_doc"], ["f_jup", "f_haru"], ["f_haru"], ["f_fly", "f_jup"]], "alt": "만화 4장: 박사의 연구실 메일함에서 봉투가 쏟아지는 장면, 메일 더미 앞에서 주판봇이 땀을 흘리며 주판을 튕기는 장면, 봉투 위의 링크·느낌표·글자를 세다 눈이 반짝이는 하루, 봉투들이 점이 되어 x·y·z 좌표 격자 위로 떠오르고 초파리가 팔짱을 낀 장면."},COMIC_BASE='images/comic/',COVER_SRC='images/cover.webp';
+const COMIC={"img": ["c1_mailbox", "c2_sorter", "c3_numbers", "c4_grid"], "faces": [["f_doc"], ["f_jup", "f_haru"], ["f_haru"], ["f_fly", "f_jup"]], "alt": "만화 4장: 박사의 연구실 메일함에서 봉투가 쏟아져 박사가 머리를 긁는 장면, 빨강·파랑 상자 앞에서 주판봇이 봉투를 잘못 넣고 땀을 흘리는 장면, 봉투를 들어 올린 하루 주위로 링크·글자·느낌표 아이콘이 떠오르는 장면, 봉투가 빨강·파랑 점이 되어 x·y·z 좌표 축 사이로 떠오르는 장면"},COMIC_BASE='images/comic/',COVER_SRC='images/cover.webp';
 /* ---------- 0번 파트: 만화로 보는 상황 ----------
    images/comic/<이름>.webp 가 있으면(빌드할 때 확인) 그 그림을, 없으면 표지를 천천히 옮겨 가며 보여 준다.
    그림이 없을 때는 그 장에 나오는 식구 얼굴(캐릭터 팩)을 아래에 띄운다.

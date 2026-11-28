@@ -57,8 +57,8 @@ data/mails.csv             가상 메일 660통 (원작 데이터)
 data/nn_run.json           실험 기록 (시드 0, 두 번 실행해 같은 파일)
 data/haru_lines.json       대사 · data/haru_exp.json 표정 키 · data/comic.json 만화 4장
 data/sprites.json          캐릭터 팩 얼굴 (WebP data URI)
-images/cover.webp          표지 (지금은 캐릭터 팩으로 만든 임시판 → Genspark 판으로 교체)
-images/comic/              만화 4장 (Genspark, 아직 없으면 표지로 대신)
+images/cover.webp          표지 (Genspark)
+images/comic/              만화 4장 (Genspark)
 docs/genspark_prompts.md   Genspark 그림 지시문
 tools/experiment.py        실험 재현 (numpy · pandas)
 tools/sprites.py           캐릭터 팩 → sprites.json (../fruitfly-lab-expressions 필요)
