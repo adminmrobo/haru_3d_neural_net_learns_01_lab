@@ -12,7 +12,7 @@ Characters (keep exactly):
 - HARU: young woman lab assistant, long straight pink hair with navy-blue streaks, two hair buns on top, one ahoge strand, big blue eyes, lavender hoodie under a white lab coat.
 - FRUIT FLY RESEARCHER: anthropomorphic fruit fly, big red compound eyes, blue-and-gold helmet, two pink and blue curly antenna cables, translucent wings, black body in a white lab coat.
 - JUPANBOT: boxy beige retro robot, CRT monitor head with a green screen showing a simple pixel face, short thin antenna with a small dark-brown tip, gray segmented arms, tank treads, holding a wooden abacus.
-- DOCTOR: the lab's senior researcher from the character pack (keep the pack's look: white lab coat, calm smile).
+- DOCTOR: middle-aged man, spiky black hair with one white streak at the front and a short low ponytail, thick dark eyebrows, teal rectangular glasses, calm smile, black vest and dark tie under a white lab coat.
 ```
 
 ## 1. 표지 (cover.webp)
