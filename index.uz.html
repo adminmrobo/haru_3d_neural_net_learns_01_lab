@@ -520,7 +520,7 @@ function finish(){ended=true;endT=lineStart=performance.now();$("#play").textCon
   $("#dots").innerHTML=END.links.map(([t,h])=>h?`<a class="endbtn" href="${h}">${t}</a>`:`<button class="endbtn" data-restart="1">${t}</button>`).join("");$("#ltitle").textContent="Tugadi!";$("#lines").innerHTML=`<li class="on">${esc(END.line)}</li>`}
 document.addEventListener("keydown",e=>{if(e.target.tagName==="SELECT")return;if(e.key===" "){e.preventDefault();togglePlay()}if(e.key==="ArrowRight")advance();if(e.key==="ArrowLeft")si>0?setLine(si-1):go(Math.max(0,part-1))});
 
-let dpr=1;function size(){dpr=devicePixelRatio||1;const w=cv.parentElement.clientWidth;W=w;H=Math.max(300,Math.min(540,Math.round(w*.62)));cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+"px"}
+let dpr=1;function size(){dpr=devicePixelRatio||1;const w=cv.parentElement.clientWidth;W=w;H=Math.max(300,Math.min(Math.round(w*.62),Math.max(540,Math.round(innerHeight*.66))));cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+"px"}
 new ResizeObserver(size).observe(cv.parentElement);size();
 let lastTxt="",lastWho="";
 function loop(){const now=performance.now(),T=(now-t0)/1000,el=(now-lineStart)/1000,d=durOf(part,si);
